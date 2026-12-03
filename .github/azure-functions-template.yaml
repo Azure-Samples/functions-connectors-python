@@ -1,0 +1,17 @@
+# This descriptor drives template package creation in the packaging pipeline.
+schemaVersion: 1
+
+identity: Azure.Functions.Templates.PollingConnectorsPython
+description: Create Python Azure Functions apps that poll Office 365 and SharePoint.
+
+projects:
+  - name: Azure Functions Office 365 Polling Connector (Python)
+    shortName: office365-connector-trigger-python
+    root: office365App/polling
+    stack: python
+    language: "Python"
+  - name: Azure Functions SharePoint Polling Connector (Python)
+    shortName: sharepoint-connector-trigger-python
+    root: sharepointApp/polling
+    stack: python
+    language: "Python"
