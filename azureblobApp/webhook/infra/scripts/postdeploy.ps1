@@ -106,7 +106,7 @@ try {
         @{ path = $notifFile; value = $notification },
         @{ path = $parametersFile; value = @(@{ name = 'dataset'; value = $monitoredStorageAccountName }, @{ name = 'folderId'; value = $folderId }) },
         @{ path = $connectionFile; value = @{ connectionName = $connectorNamespaceConnectionName; connectorName = 'azureblob' } },
-        @{ path = $metadataFile; value = @{ destinationType = 'functionApp'; functionAppName = $functionAppName; functionAppResourceGroup = $resourceGroupName; functionAppSubscriptionId = $subscriptionId; functionName = $functionName; recurrenceFrequency = 'Minute'; recurrenceInterval = '5' } }
+        @{ path = $metadataFile; value = @{ destinationType = 'functionApp'; functionAppName = $functionAppName; functionAppResourceGroup = $resourceGroupName; functionAppSubscriptionId = $subscriptionId; functionName = $functionName; recurrenceFrequency = 'Minute'; recurrenceInterval = '1' } }
     )) {
         $stream = New-PrivateStagingStream $document.path
         $ownedFiles.Add($document.path)

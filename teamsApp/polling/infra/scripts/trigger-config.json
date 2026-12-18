@@ -1,6 +1,10 @@
 {
   "connectorName": "teams",
   "namePrefix": "teams",
+  "recurrence": {
+    "recurrenceFrequency": "Minute",
+    "recurrenceInterval": "1"
+  },
   "triggers": [
     {
       "functionName": "OnNewChannelMessage",

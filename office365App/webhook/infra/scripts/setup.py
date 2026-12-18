@@ -264,7 +264,7 @@ def configure_webhooks(outputs: dict, collection: str, resources: list[dict],
             properties.pop(read_only, None)
         metadata = properties.setdefault("metadata", {})
         metadata.setdefault("recurrenceFrequency", "Minute")
-        metadata.setdefault("recurrenceInterval", "5")
+        metadata.setdefault("recurrenceInterval", "1")
         for field in ("destinationType", "functionAppName", "functionAppResourceGroup",
                       "functionAppSubscriptionId", "functionName"):
             metadata.pop(field, None)
