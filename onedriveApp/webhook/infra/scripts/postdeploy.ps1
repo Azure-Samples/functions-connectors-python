@@ -367,7 +367,7 @@ foreach ($trigger in $triggers) {
             @{ path = $notifFile; value = $notification },
             @{ path = $parametersFile; value = @(@{ name = 'folderId'; value = $onedriveFolderId }) },
             @{ path = $connectionFile; value = @{ connectionName = $onedriveConnectionName; connectorName = 'onedriveforbusiness' } },
-            @{ path = $metadataFile; value = @{ destinationType = 'functionApp'; functionAppName = $functionAppName; functionAppResourceGroup = $resourceGroupName; functionAppSubscriptionId = $subscriptionId; functionName = $functionName; recurrenceFrequency = 'Minute'; recurrenceInterval = '5' } }
+            @{ path = $metadataFile; value = @{ destinationType = 'functionApp'; functionAppName = $functionAppName; functionAppResourceGroup = $resourceGroupName; functionAppSubscriptionId = $subscriptionId; functionName = $functionName; recurrenceFrequency = 'Minute'; recurrenceInterval = '1' } }
         )) {
             $stream = New-PrivateStagingStream $document.path
             $ownedFiles.Add($document.path)

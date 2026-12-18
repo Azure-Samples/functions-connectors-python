@@ -249,7 +249,8 @@ class Setup:
             "state": "Enabled", "type": "NotSpecified",
             "metadata": {"destinationType": "functionApp", "functionAppSubscriptionId": self.outputs["AZURE_SUBSCRIPTION_ID"],
                          "functionAppResourceGroup": self.outputs["resourceGroupName"],
-                         "functionAppName": self.outputs["functionAppName"], "functionName": definition["functionName"]},
+                         "functionAppName": self.outputs["functionAppName"], "functionName": definition["functionName"],
+                         **self.config.get("recurrence", {})},
         }
 
     def owned(self, resource, definition):

@@ -145,7 +145,7 @@ try {
                 '--connection-details', "{connectionName:$connectorNamespaceConnectionName,connectorName:teams}",
                 '--operation-name', $FunctionName, '--parameters', "@$parametersFile",
                 '--notification-details', "@$notificationFile", '--state', 'Enabled', '--description', $Description,
-                '--metadata', "{destinationType:functionApp,functionAppName:$functionAppName,functionAppResourceGroup:$resourceGroupName,functionAppSubscriptionId:$subscriptionId,functionName:$FunctionName,recurrenceFrequency:Minute,recurrenceInterval:'5'}",
+                '--metadata', "{destinationType:functionApp,functionAppName:$functionAppName,functionAppResourceGroup:$resourceGroupName,functionAppSubscriptionId:$subscriptionId,functionName:$FunctionName,recurrenceFrequency:Minute,recurrenceInterval:'1'}",
                 '-o', 'none') | Out-Null
         }
         catch { $failure = $_; throw }

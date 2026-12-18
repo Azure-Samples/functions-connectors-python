@@ -1,6 +1,10 @@
 {
   "connectorName": "onedriveforbusiness",
   "namePrefix": "onedrive",
+  "recurrence": {
+    "recurrenceFrequency": "Minute",
+    "recurrenceInterval": "1"
+  },
   "triggers": [
     {
       "functionName": "OnOneDriveNewFile",

@@ -308,7 +308,7 @@ def configure_triggers(outputs: dict, mode: str, collection: str, resources: lis
         else:
             metadata = properties.setdefault("metadata", {})
             metadata.setdefault("recurrenceFrequency", "Minute")
-            metadata.setdefault("recurrenceInterval", "5")
+            metadata.setdefault("recurrenceInterval", "1")
             for field in ("destinationType", "functionAppName", "functionAppResourceGroup", "functionAppSubscriptionId", "functionName"):
                 metadata.pop(field, None)
             if not local:

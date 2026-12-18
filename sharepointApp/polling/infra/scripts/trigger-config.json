@@ -1,6 +1,10 @@
 {
   "connectorName": "sharepointonline",
   "namePrefix": "sharepoint",
+  "recurrence": {
+    "recurrenceFrequency": "Minute",
+    "recurrenceInterval": "1"
+  },
   "triggers": [
     {
       "functionName": "OnSharepointNewFile",

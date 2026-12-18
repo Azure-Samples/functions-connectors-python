@@ -1,6 +1,10 @@
 {
   "connectorName": "office365",
   "namePrefix": "office365",
+  "recurrence": {
+    "recurrenceFrequency": "Minute",
+    "recurrenceInterval": "1"
+  },
   "triggers": [
     {
       "functionName": "OnNewEmail",
