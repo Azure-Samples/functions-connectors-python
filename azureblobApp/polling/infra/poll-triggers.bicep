@@ -24,6 +24,11 @@ resource triggerConfig 'Microsoft.Web/connectorGateways/triggerConfigs@2026-05-0
     state: 'Enabled'
     type: 'NotSpecified'
     description: 'Azure Blob OnAzureBlobUpdatedFile with Poll delivery.'
+    // How often the Connector Namespace checks the container for changes.
+    metadata: {
+      recurrenceFrequency: 'Minute'
+      recurrenceInterval: '1'
+    }
   }
 }
 

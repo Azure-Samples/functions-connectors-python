@@ -227,7 +227,7 @@ create_trigger() {
     --arg subscription "$subscriptionId" --arg functionName "$functionName" \
     '{destinationType: "functionApp", functionAppName: $app, functionAppResourceGroup: $group,
       functionAppSubscriptionId: $subscription, functionName: $functionName,
-      recurrenceFrequency: "Minute", recurrenceInterval: "5"}')
+      recurrenceFrequency: "Minute", recurrenceInterval: "1"}')
   local verb=create connectionDetails
   if jq -e --arg name "$triggerName" 'index($name) != null' <<< "$existingTriggers" >/dev/null; then verb=update; fi
   connectionDetails=$(jq -cn --arg connection "$onedriveConnectionName" '{connectionName:$connection,connectorName:"onedriveforbusiness"}')

@@ -108,7 +108,7 @@ connectionDetails=$(jq -cn --arg connection "$connectorNamespaceConnectionName" 
 metadata=$(jq -cn --arg app "$functionAppName" --arg group "$resourceGroupName" \
   --arg subscription "$subscriptionId" --arg functionName "$functionName" \
   '{destinationType:"functionApp",functionAppName:$app,functionAppResourceGroup:$group,
-    functionAppSubscriptionId:$subscription,functionName:$functionName,recurrenceFrequency:"Minute",recurrenceInterval:"5"}')
+    functionAppSubscriptionId:$subscription,functionName:$functionName,recurrenceFrequency:"Minute",recurrenceInterval:"1"}')
 verb=create
 if jq -e --arg name "$triggerName" 'index($name) != null' <<< "$existingTriggers" >/dev/null; then verb=update; fi
 az connector-namespace trigger "$verb" \

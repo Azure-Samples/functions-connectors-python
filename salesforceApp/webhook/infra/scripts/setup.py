@@ -416,7 +416,7 @@ def configure(outputs: dict, root: str, mode: str, triggers: list[dict], *, appl
         properties.setdefault("description", "Salesforce " + operation + " -> " + function)
         properties.setdefault("metadata", {}).update(metadata(outputs, function))
         properties["metadata"].setdefault("recurrenceFrequency", "Minute")
-        properties["metadata"].setdefault("recurrenceInterval", "5")
+        properties["metadata"].setdefault("recurrenceInterval", "1")
         properties.update(connectionDetails={"connectorName": "salesforce",
                                              "connectionName": outputs["connectorNamespaceConnectionName"]},
                           operationName=operation, parameters=selected[function]["parameters"], state="Enabled")
